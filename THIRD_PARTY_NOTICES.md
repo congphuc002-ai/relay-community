@@ -1,5 +1,7 @@
 # Third-party notices
 
+This inventory refers to the Community application ZIP: the cited `licenses/` files are included with the application, not with this documentation repository.
+
 Local build uses the exact versions in package-lock.json. React, React DOM, Scheduler, Lucide, GSAP and Lenis are bundled into the browser output; fonts are embedded from the local assets folder. Build tools and test tools are development dependencies.
 
 - esbuild 0.25.12 — MIT — licenses/esbuild-LICENSE.txt (standalone IIFE conversion at build time)
