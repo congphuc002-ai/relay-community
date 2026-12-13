@@ -1,0 +1,20 @@
+RELAY-PACK v1
+Tiêu đề: Resume an interrupted video render
+Kênh: #video-pipeline
+Chặng: CORE
+## Mục tiêu
+Resume without overwriting completed scenes.
+## Ngữ cảnh
+Synthetic training case. Rendering stopped during scene 04. The checkpoint lists scenes 01 through 03.
+Unverified — The integrity of scene 03 is still unknown.
+## Đã làm
+- [khai báo] Prepared a resume plan.
+- [bằng chứng] The checkpoint contains three entries. | bằng chứng: Synthetic checkpoint.json entries 01, 02 and 03
+## Bước tiếp theo
+- Compare the digest of scene 03 with its checkpoint entry.
+## Điều kiện hoàn thành
+- The comparison shows a match or a recorded mismatch.
+## Ràng buộc
+- Keep source clips read-only.
+- Never rerender confirmed scenes.
+END RELAY-PACK v1
