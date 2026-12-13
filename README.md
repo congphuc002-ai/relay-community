@@ -1,6 +1,6 @@
 # Relay Community 0.6.0 beta
 
-[Tiếng Việt](README.vi.md) · [Release v0.6.0-beta.1](../../releases/tag/v0.6.0-beta.1)
+[Tiếng Việt](README.vi.md) · [Release v0.6.0-beta.1](https://github.com/congphuc002-ai/relay-community/releases/tag/v0.6.0-beta.1)
 
 Pass a reviewed project handoff to a fresh AI session with a goal, constraints, evidence and one next action. Relay organizes what you supply; it does not independently verify claims or send files to another service.
 
