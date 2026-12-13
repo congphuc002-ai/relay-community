@@ -1,6 +1,6 @@
 # Relay Community 0.6.0 beta
 
-[English](README.md) · [Bản phát hành v0.6.0-beta.1](../../releases/tag/v0.6.0-beta.1)
+[English](README.md) · [Bản phát hành v0.6.0-beta.1](https://github.com/congphuc002-ai/relay-community/releases/tag/v0.6.0-beta.1)
 
 Bàn giao dự án sang một phiên AI mới với mục tiêu, ràng buộc, bằng chứng và một việc tiếp theo. Relay sắp xếp dữ liệu anh đưa vào, không tự xác minh lời khai hay gửi tệp đi.
 
