@@ -1,0 +1,20 @@
+RELAY-PACK v1
+Tiêu đề: Catch a catalog price change
+Kênh: #python-tools
+Chặng: QA
+## Mục tiêu
+Decide whether a catalog import is safe to resume.
+## Ngữ cảnh
+Synthetic training case. Two synthetic CSV files have different sort orders. Use sku as the key.
+Unverified — The 90 percent reduction has not been approved.
+## Đã làm
+- [khai báo] Compared price fields for the changed SKUs.
+- [bằng chứng] Two prices changed. | bằng chứng: expected.csv rows 2–3 in the synthetic catalog case
+## Bước tiếp theo
+- Confirm the intended price of SKU-0004 with the catalog owner.
+## Điều kiện hoàn thành
+- The approved price for SKU-0004 is recorded.
+## Ràng buộc
+- Preserve the original exports.
+- Do not publish the catalog before approval.
+END RELAY-PACK v1

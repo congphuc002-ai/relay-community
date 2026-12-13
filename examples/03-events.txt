@@ -1,0 +1,20 @@
+RELAY-PACK v1
+Tiêu đề: Investigate a repeated delivery
+Kênh: #n8n-automation
+Chặng: QA
+## Mục tiêu
+Reproduce duplicate processing before changing a workflow.
+## Ngữ cảnh
+Synthetic training case. A synthetic inbox recorded the same event twice.
+Unverified — A duplicate downstream write has not been established.
+## Đã làm
+- [khai báo] Separated the two records.
+- [bằng chứng] Both records share one event ID. | bằng chứng: Synthetic events.csv lines 2 and 3, event DEMO-42
+## Bước tiếp theo
+- Count output rows for DEMO-42 in the isolated test sink.
+## Điều kiện hoàn thành
+- The observed count is recorded.
+## Ràng buộc
+- Use a test sink only.
+- Do not send live notifications.
+END RELAY-PACK v1
